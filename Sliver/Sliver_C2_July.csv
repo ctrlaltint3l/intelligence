@@ -1,0 +1,441 @@
+ip,asn.number,asn.name,asn.country_code,asn.country_name
+2.26.121.28,210546,CHSL ONE LTD,RU,Russia
+3.21.191.242,16509,"Amazon.com, Inc.",US,United States
+5.45.185.93,202422,G-Core Labs S.A.,US,United States
+5.230.201.54,200051,VPSLab Networks,DE,Germany
+8.138.254.253,37963,"Hangzhou Alibaba Advertising Co.,Ltd.",CN,China
+8.211.194.92,45102,"Alibaba (US) Technology Co., Ltd.",GB,United Kingdom
+8.219.149.222,45102,"Alibaba (US) Technology Co., Ltd.",SG,Singapore
+8.220.195.197,45102,"Alibaba (US) Technology Co., Ltd.",KR,South Korea
+9.223.178.81,8075,Microsoft Corporation,SE,Sweden
+13.222.116.11,14618,"Amazon.com, Inc.",US,United States
+14.103.50.128,4811,China Telecom (Group),CN,China
+15.135.90.54,16509,"Amazon.com, Inc.",AU,Australia
+15.164.232.248,16509,"Amazon.com, Inc.",KR,South Korea
+15.204.173.19,16276,OVH SAS,US,United States
+15.235.37.196,16276,OVH SAS,CA,Canada
+15.235.166.83,16276,OVH SAS,SG,Singapore
+15.235.204.51,16276,OVH SAS,SG,Singapore
+16.59.216.109,16509,"Amazon.com, Inc.",US,United States
+18.136.148.19,16509,"Amazon.com, Inc.",SG,Singapore
+20.118.243.73,8075,Microsoft Corporation,US,United States
+20.195.182.152,8075,Microsoft Corporation,BR,Brazil
+20.197.237.54,8075,Microsoft Corporation,BR,Brazil
+23.94.169.118,36352,HostPapa,US,United States
+23.94.252.82,207043,DEDIK SERVICES LIMITED,US,United States
+23.94.252.94,207043,DEDIK SERVICES LIMITED,US,United States
+23.95.230.28,36352,HostPapa,US,United States
+23.100.26.22,8075,Microsoft Corporation,US,United States
+23.238.36.235,54290,Hostwinds LLC.,US,United States
+23.254.226.156,54290,Hostwinds LLC.,NL,The Netherlands
+24.137.215.159,812,Rogers Communications Canada Inc.,CA,Canada
+24.144.90.215,14061,"DigitalOcean, LLC",US,United States
+27.102.138.15,45996,DAOU TECHNOLOGY,KR,South Korea
+31.58.87.123,56971,AS56971 Cloud,US,United States
+31.59.118.242,152586,Kuroit,US,United States
+31.172.80.82,214036,"Ultahost, Inc.",DE,Germany
+34.87.24.96,396982,Google LLC,SG,Singapore
+34.100.196.210,396982,Google LLC,IN,India
+34.102.87.198,396982,Google LLC,US,United States
+34.175.95.87,396982,Google LLC,ES,Spain
+35.212.172.98,19527,Google LLC,US,United States
+36.150.237.12,56046,China Mobile communications corporation,CN,China
+37.27.246.99,24940,Hetzner Online GmbH,FI,Finland
+37.60.246.25,51167,Contabo GmbH,FR,France
+38.47.122.77,55933,Cloudie Limited,HK,Hong Kong
+38.54.42.134,138915,Kaopu Cloud HK Limited,BD,Bangladesh
+38.54.59.178,138915,Kaopu Cloud HK Limited,EG,Egypt
+38.55.232.157,400619,AROSSCLOUD INC.,HK,Hong Kong
+38.55.232.215,400619,AROSSCLOUD INC.,HK,Hong Kong
+38.60.220.112,138915,Kaopu Cloud HK Limited,KR,South Korea
+38.95.75.2,979,NetLab Global,HK,Hong Kong
+38.127.216.221,44259,"Ultahost, Inc.",SG,Singapore
+38.181.49.81,137535,JT TELECOM INTERNATIONAL PTE.LTD.,SG,Singapore
+38.190.245.20,133199,SonderCloud Limited,HK,Hong Kong
+38.207.176.218,139659,LUCIDACLOUD LIMITED,HK,Hong Kong
+39.100.86.138,37963,"Hangzhou Alibaba Advertising Co.,Ltd.",CN,China
+42.112.213.93,18403,FPT Telecom Company,VN,Vietnam
+42.193.120.28,45090,Shenzhen Tencent Computer Systems Company Limited,CN,China
+43.130.69.135,132203,"Tencent Building, Kejizhongyi Avenue",US,United States
+43.160.235.200,132203,"Tencent Building, Kejizhongyi Avenue",SG,Singapore
+43.162.82.191,132203,"Tencent Building, Kejizhongyi Avenue",US,United States
+43.228.79.77,134765,CHINANET Yunnan province IDC1 network,CN,China
+43.251.225.232,401701,cognetcloud INC,HK,Hong Kong
+44.217.217.119,14618,"Amazon.com, Inc.",US,United States
+45.38.20.86,215659,Aokigahara SRL,US,United States
+45.63.62.179,20473,"The Constant Company, LLC",US,United States
+45.74.36.113,212238,Datacamp Limited,SG,Singapore
+45.76.186.246,20473,"The Constant Company, LLC",SG,Singapore
+45.77.33.208,20473,"The Constant Company, LLC",SG,Singapore
+45.79.193.74,63949,Akamai Connected Cloud,US,United States
+45.79.203.94,63949,Akamai Connected Cloud,US,United States
+45.79.219.204,63949,Akamai Connected Cloud,US,United States
+45.86.163.129,199959,GWY IT PTY LTD,DE,Germany
+45.87.245.85,212165,Alex Group LLC,RU,Russia
+45.94.31.101,210558,1337 Services GmbH,NL,The Netherlands
+45.136.15.135,139659,LUCIDACLOUD LIMITED,HK,Hong Kong
+45.145.229.134,139659,LUCIDACLOUD LIMITED,HK,Hong Kong
+45.153.34.164,51396,Pfcloud UG,NL,The Netherlands
+45.154.98.135,210558,1337 Services GmbH,NL,The Netherlands
+45.156.248.2,200698,Globalhost d.o.o.,BA,Bosnia and Herzegovina
+45.207.194.52,401701,cognetcloud INC,HK,Hong Kong
+45.250.199.242,132839,POWER LINE DATACENTER,HK,Hong Kong
+45.250.199.243,132839,POWER LINE DATACENTER,HK,Hong Kong
+45.250.199.244,132839,POWER LINE DATACENTER,HK,Hong Kong
+45.250.199.245,132839,POWER LINE DATACENTER,HK,Hong Kong
+45.250.199.246,132839,POWER LINE DATACENTER,HK,Hong Kong
+46.38.238.27,197540,netcup GmbH,DE,Germany
+46.101.64.237,14061,"DigitalOcean, LLC",GB,United Kingdom
+46.225.150.129,24940,Hetzner Online GmbH,DE,Germany
+46.225.180.111,24940,Hetzner Online GmbH,DE,Germany
+47.80.18.76,45102,"Alibaba (US) Technology Co., Ltd.",KR,South Korea
+47.84.83.56,45102,"Alibaba (US) Technology Co., Ltd.",SG,Singapore
+47.91.30.143,45102,"Alibaba (US) Technology Co., Ltd.",JP,Japan
+47.93.135.155,37963,"Hangzhou Alibaba Advertising Co.,Ltd.",CN,China
+47.104.0.109,37963,"Hangzhou Alibaba Advertising Co.,Ltd.",CN,China
+47.105.109.104,37963,"Hangzhou Alibaba Advertising Co.,Ltd.",CN,China
+47.116.113.15,37963,"Hangzhou Alibaba Advertising Co.,Ltd.",CN,China
+47.121.136.51,37963,"Hangzhou Alibaba Advertising Co.,Ltd.",CN,China
+47.237.100.236,45102,"Alibaba (US) Technology Co., Ltd.",SG,Singapore
+49.7.54.73,23724,"IDC, China Telecommunications Corporation",CN,China
+49.7.54.77,23724,"IDC, China Telecommunications Corporation",CN,China
+49.51.199.234,132203,"Tencent Building, Kejizhongyi Avenue",US,United States
+49.51.230.17,132203,"Tencent Building, Kejizhongyi Avenue",US,United States
+49.232.199.250,45090,Shenzhen Tencent Computer Systems Company Limited,CN,China
+51.15.8.6,12876,Scaleway SAS,NL,The Netherlands
+51.38.146.21,16276,OVH SAS,PL,Poland
+51.75.62.52,16276,OVH SAS,PL,Poland
+51.83.185.120,16276,OVH SAS,PL,Poland
+51.158.144.212,12876,Scaleway SAS,NL,The Netherlands
+51.195.109.112,16276,OVH SAS,DE,Germany
+51.222.139.22,16276,OVH SAS,CA,Canada
+52.173.131.28,8075,Microsoft Corporation,US,United States
+52.175.50.182,8075,Microsoft Corporation,HK,Hong Kong
+52.188.156.51,8075,Microsoft Corporation,US,United States
+57.129.110.30,16276,OVH SAS,DE,Germany
+57.158.27.132,8075,Microsoft Corporation,HK,Hong Kong
+62.60.159.153,210644,AEZA GROUP LLC,SE,Sweden
+62.171.141.240,51167,Contabo GmbH,FR,France
+62.171.166.237,51167,Contabo GmbH,FR,France
+64.23.139.223,14061,"DigitalOcean, LLC",US,United States
+64.23.184.180,14061,"DigitalOcean, LLC",US,United States
+64.23.192.235,14061,"DigitalOcean, LLC",US,United States
+64.23.231.32,14061,"DigitalOcean, LLC",US,United States
+64.90.1.146,979,NetLab Global,HK,Hong Kong
+64.176.41.241,20473,"The Constant Company, LLC",JP,Japan
+64.177.86.143,20473,"The Constant Company, LLC",MX,Mexico
+64.225.49.99,14061,"DigitalOcean, LLC",US,United States
+64.227.87.165,14061,"DigitalOcean, LLC",US,United States
+64.235.35.39,26277,ServerPoint.com,US,United States
+64.235.43.82,26277,ServerPoint.com,SG,Singapore
+65.87.7.66,215659,Aokigahara SRL,US,United States
+65.87.7.182,215659,Aokigahara SRL,US,United States
+66.154.127.217,35916,MULTACOM CORPORATION,US,United States
+67.215.248.205,36352,HostPapa,US,United States
+67.217.228.212,399629,BL Networks,US,United States
+68.183.77.89,14061,"DigitalOcean, LLC",DE,Germany
+68.183.182.113,14061,"DigitalOcean, LLC",SG,Singapore
+69.30.210.156,32097,"WholeSale Internet, Inc.",US,United States
+70.39.178.235,979,NetLab Global,US,United States
+72.11.148.144,36352,HostPapa,CA,Canada
+72.142.102.158,812,Rogers Communications Canada Inc.,CA,Canada
+74.0.32.96,399486,12651980 CANADA INC.,GB,United Kingdom
+77.42.87.186,24940,Hetzner Online GmbH,FI,Finland
+78.47.52.67,24940,Hetzner Online GmbH,DE,Germany
+80.78.28.231,39287,Materialism s.r.l.,DK,Denmark
+80.91.79.31,44066,firstcolo GmbH,DE,Germany
+80.94.93.47,47890,UNMANAGED LTD,RO,Romania
+80.96.108.88,200019,ALEXHOST SRL,MD,Moldova
+80.96.109.197,48753,AVA HOST SRL,MD,Moldova
+80.97.124.202,200019,ALEXHOST SRL,MD,Moldova
+81.17.99.140,51167,Contabo GmbH,FR,France
+82.165.79.60,8560,IONOS SE,DE,Germany
+82.165.218.73,8560,IONOS SE,DE,Germany
+82.221.101.200,50613,Advania Island ehf,IS,Iceland
+84.17.45.180,60068,Datacamp Limited,US,United States
+85.121.5.41,200019,ALEXHOST SRL,MD,Moldova
+85.122.114.42,200019,ALEXHOST SRL,MD,Moldova
+85.137.52.82,43641,SOLLUTIUM EU Sp z.o.o.,NL,The Netherlands
+85.215.44.146,8560,IONOS SE,DE,Germany
+85.239.245.90,40021,Contabo Inc.,US,United States
+87.107.191.39,44436,Toosee Ertebatat Damavand,IR,Iran
+89.35.131.140,43641,SOLLUTIUM EU Sp z.o.o.,NL,The Netherlands
+89.125.187.155,212477,RoyaleHosting BV,NL,The Netherlands
+89.167.19.231,24940,Hetzner Online GmbH,FI,Finland
+91.92.40.62,215762,Bullet Group LTD,BG,Bulgaria
+91.92.240.109,202412,Omegatech LTD,DE,Germany
+91.92.241.102,202412,Omegatech LTD,NL,The Netherlands
+91.193.25.90,9002,RETN Limited,LV,Latvia
+91.199.154.103,62212,SmartApe OU,CZ,Czechia
+92.42.45.30,206996,ZAP-Hosting GmbH,DE,Germany
+92.113.124.28,134677,Dromatics Systems Pte Ltd,JP,Japan
+92.119.127.191,29066,velia.net Internetdienste GmbH,FR,France
+92.242.164.31,57043,HOSTKEY B.V.,FI,Finland
+95.179.149.93,20473,"The Constant Company, LLC",NL,The Netherlands
+96.126.176.92,19318,"Interserver, Inc",US,United States
+101.42.96.140,45090,Shenzhen Tencent Computer Systems Company Limited,CN,China
+103.52.155.111,401701,cognetcloud INC,HK,Hong Kong
+103.75.183.232,151858,INTERDIGI JOINT STOCK COMPANY,VN,Vietnam
+103.97.203.21,136258,"BrainStorm Network, Inc",IN,India
+103.114.160.36,142036,Hosteons Pte. Ltd.,US,United States
+103.114.163.16,142036,Hosteons Pte. Ltd.,US,United States
+103.121.92.150,401701,cognetcloud INC,HK,Hong Kong
+103.121.95.90,401701,cognetcloud INC,HK,Hong Kong
+103.166.184.15,135905,VIETNAM POSTS AND TELECOMMUNICATIONS GROUP,VN,Vietnam
+103.185.249.13,401696,cognetcloud INC,HK,Hong Kong
+103.212.187.217,401701,cognetcloud INC,HK,Hong Kong
+103.236.55.218,4816,China Telecom (Group),CN,China
+103.245.251.195,38244,VNG Corporation,VN,Vietnam
+104.194.151.202,198983,Joseph Hofmann trading as 'Tornado Datacenter GmbH & Co. KG',GB,United Kingdom
+104.207.76.244,22612,"Namecheap, Inc.",US,United States
+104.239.66.155,214961,Stellar Group SAS,FR,France
+104.248.163.130,14061,"DigitalOcean, LLC",GB,United Kingdom
+104.248.185.92,14061,"DigitalOcean, LLC",US,United States
+104.248.194.81,14061,"DigitalOcean, LLC",NL,The Netherlands
+104.248.229.157,14061,"DigitalOcean, LLC",US,United States
+106.14.59.148,37963,"Hangzhou Alibaba Advertising Co.,Ltd.",CN,China
+107.23.60.48,14618,"Amazon.com, Inc.",US,United States
+107.170.13.44,14061,"DigitalOcean, LLC",US,United States
+107.175.202.19,36352,HostPapa,US,United States
+108.61.187.176,20473,"The Constant Company, LLC",JP,Japan
+108.143.227.46,8075,Microsoft Corporation,NL,The Netherlands
+109.107.140.235,3258,xTom Japan Corporation,JP,Japan
+109.107.140.248,3258,xTom Japan Corporation,JP,Japan
+109.123.239.6,141995,Contabo Asia Private Limited,SG,Singapore
+109.199.126.209,51167,Contabo GmbH,FR,France
+111.90.149.28,45839,Shinjiru Technology Sdn Bhd,MY,Malaysia
+111.170.148.164,151185,China Telecom,CN,China
+114.55.105.65,37963,"Hangzhou Alibaba Advertising Co.,Ltd.",CN,China
+114.55.172.7,37963,"Hangzhou Alibaba Advertising Co.,Ltd.",CN,China
+116.118.95.184,135944,VinhNam Commercial informatics service corporation,VN,Vietnam
+116.198.204.146,137699,CHINATELECOM Jiangsu Suqian IDC network,CN,China
+116.202.158.114,24940,Hetzner Online GmbH,DE,Germany
+117.148.177.48,56041,China Mobile communications corporation,CN,China
+120.26.48.207,37963,"Hangzhou Alibaba Advertising Co.,Ltd.",CN,China
+120.26.146.96,37963,"Hangzhou Alibaba Advertising Co.,Ltd.",CN,China
+121.43.182.95,37963,"Hangzhou Alibaba Advertising Co.,Ltd.",CN,China
+121.78.127.232,17589,GABIA Inc.,KR,South Korea
+121.196.168.194,37963,"Hangzhou Alibaba Advertising Co.,Ltd.",CN,China
+122.114.10.199,4837,CHINA UNICOM China169 Backbone,CN,China
+123.57.230.199,37963,"Hangzhou Alibaba Advertising Co.,Ltd.",CN,China
+124.158.5.149,38732,CMC Telecom Infrastructure Company,VN,Vietnam
+124.221.46.59,45090,Shenzhen Tencent Computer Systems Company Limited,CN,China
+124.221.195.107,45090,Shenzhen Tencent Computer Systems Company Limited,CN,China
+124.222.144.44,45090,Shenzhen Tencent Computer Systems Company Limited,CN,China
+129.213.164.210,31898,Oracle Corporation,US,United States
+130.49.218.97,215540,GLOBAL CONNECTIVITY SOLUTIONS LLP,FR,France
+130.94.36.205,154177,LIGHT NODE LIMITED,TW,Taiwan
+130.94.92.169,154177,LIGHT NODE LIMITED,ID,Indonesia
+132.243.168.75,62005,BlueVPS OU,EE,Estonia
+134.122.123.227,14061,"DigitalOcean, LLC",US,United States
+134.209.177.130,14061,"DigitalOcean, LLC",GB,United Kingdom
+137.116.136.69,8075,Microsoft Corporation,SG,Singapore
+137.184.54.93,14061,"DigitalOcean, LLC",US,United States
+137.184.57.89,14061,"DigitalOcean, LLC",US,United States
+137.184.87.69,14061,"DigitalOcean, LLC",US,United States
+138.68.170.98,14061,"DigitalOcean, LLC",GB,United Kingdom
+138.68.180.119,14061,"DigitalOcean, LLC",GB,United Kingdom
+138.124.58.59,210644,AEZA GROUP LLC,DE,Germany
+138.197.224.55,14061,"DigitalOcean, LLC",US,United States
+138.226.222.47,207728,EUROHOSTER Ltd.,NL,The Netherlands
+138.226.236.13,205775,NEON CORE NETWORK LLC,DE,Germany
+139.59.41.219,14061,"DigitalOcean, LLC",IN,India
+139.59.44.30,14061,"DigitalOcean, LLC",IN,India
+139.84.164.248,20473,"The Constant Company, LLC",IN,India
+139.162.1.188,63949,Akamai Connected Cloud,SG,Singapore
+142.111.143.100,149440,Evoxt Sdn. Bhd.,MY,Malaysia
+143.110.151.209,14061,"DigitalOcean, LLC",US,United States
+143.198.83.101,14061,"DigitalOcean, LLC",SG,Singapore
+143.198.125.30,14061,"DigitalOcean, LLC",US,United States
+143.198.136.6,14061,"DigitalOcean, LLC",US,United States
+143.198.149.226,14061,"DigitalOcean, LLC",US,United States
+144.31.49.60,207957,SERV.HOST GROUP LTD,RU,Russia
+144.91.76.113,51167,Contabo GmbH,FR,France
+144.172.92.191,14956,RouterHosting LLC,US,United States
+144.172.94.37,14956,RouterHosting LLC,US,United States
+144.172.105.135,14956,RouterHosting LLC,US,United States
+144.172.107.21,14956,RouterHosting LLC,US,United States
+144.172.112.58,14956,RouterHosting LLC,US,United States
+144.172.117.100,14956,RouterHosting LLC,US,United States
+146.56.214.130,45090,Shenzhen Tencent Computer Systems Company Limited,CN,China
+146.70.155.238,9009,M247 Europe SRL,AE,United Arab Emirates
+146.70.158.198,9009,M247 Europe SRL,FR,France
+146.103.96.179,216071,SERVERS TECH FZCO,NL,The Netherlands
+146.103.99.31,216071,SERVERS TECH FZCO,NL,The Netherlands
+146.190.11.128,14061,"DigitalOcean, LLC",IN,India
+146.190.242.127,14061,"DigitalOcean, LLC",CA,Canada
+147.15.78.253,31898,Oracle Corporation,BR,Brazil
+147.182.208.147,14061,"DigitalOcean, LLC",US,United States
+147.182.231.214,14061,"DigitalOcean, LLC",US,United States
+148.135.195.70,212238,Datacamp Limited,NO,Norway
+149.28.183.35,20473,"The Constant Company, LLC",AU,Australia
+149.56.12.194,16276,OVH SAS,CA,Canada
+149.56.47.113,16276,OVH SAS,CA,Canada
+149.56.133.103,16276,OVH SAS,CA,Canada
+149.62.46.25,9312,xTom,HK,Hong Kong
+149.104.78.73,138915,Kaopu Cloud HK Limited,JP,Japan
+150.5.168.18,150436,Byteplus Pte. Ltd.,HK,Hong Kong
+150.107.31.116,131447,POPIDC powered by CSLoxinfo,TH,Thailand
+150.158.122.8,45090,Shenzhen Tencent Computer Systems Company Limited,CN,China
+151.241.154.42,399486,12651980 CANADA INC.,FR,France
+152.32.164.219,135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,TW,Taiwan
+152.42.165.30,14061,"DigitalOcean, LLC",SG,Singapore
+152.42.183.30,14061,"DigitalOcean, LLC",SG,Singapore
+152.42.214.0,14061,"DigitalOcean, LLC",SG,Singapore
+152.42.215.159,14061,"DigitalOcean, LLC",SG,Singapore
+152.53.178.69,197540,netcup GmbH,DE,Germany
+154.31.217.203,140224,Nebula Global LLC,HK,Hong Kong
+154.38.116.247,140227,"Hong Kong Communications International Co., Limited",HK,Hong Kong
+154.40.41.219,979,NetLab Global,US,United States
+154.93.103.232,138915,Kaopu Cloud HK Limited,VN,Vietnam
+154.219.98.36,401701,cognetcloud INC,HK,Hong Kong
+154.219.103.189,401701,cognetcloud INC,HK,Hong Kong
+154.220.92.178,135097,LUOGELANG (FRANCE) LIMITED,HK,Hong Kong
+154.220.121.45,135097,LUOGELANG (FRANCE) LIMITED,HK,Hong Kong
+154.220.121.60,135097,LUOGELANG (FRANCE) LIMITED,HK,Hong Kong
+155.138.129.149,20473,"The Constant Company, LLC",CA,Canada
+155.138.148.143,20473,"The Constant Company, LLC",CA,Canada
+156.224.28.224,154321,CORENET CLOUD SDN. BHD.,HK,Hong Kong
+156.239.238.37,154321,CORENET CLOUD SDN. BHD.,HK,Hong Kong
+157.230.188.147,14061,"DigitalOcean, LLC",US,United States
+157.245.14.84,14061,"DigitalOcean, LLC",US,United States
+157.245.29.108,14061,"DigitalOcean, LLC",GB,United Kingdom
+157.245.34.109,14061,"DigitalOcean, LLC",GB,United Kingdom
+157.245.101.92,14061,"DigitalOcean, LLC",IN,India
+157.245.235.51,14061,"DigitalOcean, LLC",US,United States
+158.160.98.75,200350,Yandex.Cloud LLC,RU,Russia
+158.178.141.79,31898,Oracle Corporation,AU,Australia
+158.180.236.197,31898,Oracle Corporation,IT,Italy
+158.247.221.23,20473,"The Constant Company, LLC",KR,South Korea
+159.65.18.142,14061,"DigitalOcean, LLC",GB,United Kingdom
+159.65.22.41,14061,"DigitalOcean, LLC",GB,United Kingdom
+159.65.113.187,14061,"DigitalOcean, LLC",DE,Germany
+159.65.209.64,14061,"DigitalOcean, LLC",GB,United Kingdom
+159.65.231.200,14061,"DigitalOcean, LLC",US,United States
+159.65.244.133,14061,"DigitalOcean, LLC",US,United States
+159.89.232.174,14061,"DigitalOcean, LLC",US,United States
+159.100.13.22,214036,"Ultahost, Inc.",DE,Germany
+159.100.13.23,214036,"Ultahost, Inc.",DE,Germany
+159.203.57.140,14061,"DigitalOcean, LLC",CA,Canada
+159.223.91.85,14061,"DigitalOcean, LLC",SG,Singapore
+159.223.138.182,14061,"DigitalOcean, LLC",US,United States
+161.35.162.172,14061,"DigitalOcean, LLC",GB,United Kingdom
+161.97.185.123,51167,Contabo GmbH,FR,France
+162.19.175.48,16276,OVH SAS,DE,Germany
+162.243.174.112,14061,"DigitalOcean, LLC",US,United States
+162.254.35.170,22612,"Namecheap, Inc.",US,United States
+163.172.71.54,12876,Scaleway SAS,FR,France
+164.68.123.50,51167,Contabo GmbH,FR,France
+164.90.149.44,14061,"DigitalOcean, LLC",US,United States
+164.90.197.183,14061,"DigitalOcean, LLC",NL,The Netherlands
+164.90.231.249,14061,"DigitalOcean, LLC",DE,Germany
+164.92.145.60,14061,"DigitalOcean, LLC",NL,The Netherlands
+165.154.254.203,142002,Scloud Pte Ltd,US,United States
+165.227.47.194,14061,"DigitalOcean, LLC",CA,Canada
+165.227.231.125,14061,"DigitalOcean, LLC",GB,United Kingdom
+166.1.91.188,47516,DEHOST INTERNET VE BILISIM TEKNOLOJILERI SANAYI TICARET LIMITED SIRKETI,TR,Turkey
+166.88.160.72,399646,Snaju Development,US,United States
+167.17.47.252,43180,Trunk Networks LTD,SG,Singapore
+167.71.13.103,14061,"DigitalOcean, LLC",NL,The Netherlands
+167.71.14.20,14061,"DigitalOcean, LLC",NL,The Netherlands
+167.71.16.171,14061,"DigitalOcean, LLC",US,United States
+167.71.184.214,14061,"DigitalOcean, LLC",US,United States
+167.71.221.150,14061,"DigitalOcean, LLC",SG,Singapore
+167.99.51.2,14061,"DigitalOcean, LLC",US,United States
+167.172.137.13,14061,"DigitalOcean, LLC",US,United States
+167.172.178.108,14061,"DigitalOcean, LLC",DE,Germany
+167.172.239.135,14061,"DigitalOcean, LLC",US,United States
+169.40.135.133,209274,Kraken Network ISP LTD,DE,Germany
+170.64.177.194,14061,"DigitalOcean, LLC",AU,Australia
+170.64.203.23,14061,"DigitalOcean, LLC",AU,Australia
+170.64.254.183,14061,"DigitalOcean, LLC",AU,Australia
+170.239.87.179,52368,ZAM LTDA.,CL,Chile
+171.33.117.20,50624,Outscale SASU,FR,France
+172.86.94.94,30823,aurologic GmbH,DE,Germany
+172.86.94.189,30823,aurologic GmbH,DE,Germany
+172.86.123.61,14956,RouterHosting LLC,US,United States
+172.86.127.51,14956,RouterHosting LLC,US,United States
+172.105.103.223,63949,Akamai Connected Cloud,CA,Canada
+172.191.161.242,8075,Microsoft Corporation,US,United States
+172.234.231.235,63949,Akamai Connected Cloud,US,United States
+172.236.10.230,63949,Akamai Connected Cloud,GB,United Kingdom
+172.237.155.114,63949,Akamai Connected Cloud,US,United States
+172.245.118.81,36352,HostPapa,US,United States
+172.245.144.149,36352,HostPapa,US,United States
+173.212.223.178,51167,Contabo GmbH,FR,France
+173.230.130.248,63949,Akamai Connected Cloud,US,United States
+173.249.24.135,51167,Contabo GmbH,FR,France
+176.123.8.191,200019,ALEXHOST SRL,MD,Moldova
+177.124.72.24,52601,BIZZ INTERNET LTDA,BR,Brazil
+178.105.31.148,24940,Hetzner Online GmbH,DE,Germany
+178.128.63.20,14061,"DigitalOcean, LLC",SG,Singapore
+178.128.116.134,14061,"DigitalOcean, LLC",SG,Singapore
+178.128.140.47,14061,"DigitalOcean, LLC",NL,The Netherlands
+178.128.222.137,14061,"DigitalOcean, LLC",SG,Singapore
+180.94.20.228,138004,MIR INFO SYSTEMS LTD.,BD,Bangladesh
+180.131.145.69,16276,OVH SAS,US,United States
+182.255.45.50,6134,XNNET LLC,HK,Hong Kong
+182.255.46.159,6134,XNNET LLC,HK,Hong Kong
+184.94.215.94,22612,"Namecheap, Inc.",US,United States
+185.44.76.137,25369,Hydra Communications Ltd,GB,United Kingdom
+185.103.164.149,42007,Perviy TSOD LLC,RU,Russia
+185.103.167.126,42007,Perviy TSOD LLC,RU,Russia
+185.112.147.233,44925,1984 ehf,IS,Iceland
+185.122.171.217,214927,PSB HOSTING LTD,NL,The Netherlands
+185.130.45.68,210083,Privex Inc.,SE,Sweden
+185.132.53.171,211507,Julian Achter,NL,The Netherlands
+185.132.54.254,149440,Evoxt Sdn. Bhd.,US,United States
+185.139.214.148,200019,ALEXHOST SRL,RU,Russia
+185.139.215.144,200019,ALEXHOST SRL,NL,The Netherlands
+185.165.171.156,200651,FlokiNET ehf,RO,Romania
+185.167.60.46,46475,"Limestone Networks, Inc.",FR,France
+185.245.182.240,51167,Contabo GmbH,FR,France
+185.246.220.204,41745,Baykov Ilya Sergeevich,RU,Russia
+188.239.22.26,136907,HUAWEI CLOUDS,SG,Singapore
+192.3.101.10,36352,HostPapa,US,United States
+192.142.37.30,214036,"Ultahost, Inc.",ES,Spain
+192.241.154.36,14061,"DigitalOcean, LLC",US,United States
+192.248.166.114,20473,"The Constant Company, LLC",GB,United Kingdom
+193.111.62.133,56851,PE Skurykhin Mukola Volodumurovuch,NL,The Netherlands
+193.134.211.216,139659,LUCIDACLOUD LIMITED,HK,Hong Kong
+194.48.251.23,199639,Matej Vallo,NL,The Netherlands
+194.87.206.229,214822,MT FINANCE LLC,RU,Russia
+194.102.105.54,200019,ALEXHOST SRL,MD,Moldova
+194.102.105.193,200019,ALEXHOST SRL,MD,Moldova
+194.180.191.67,39798,MivoCloud SRL,MD,Moldova
+195.154.43.21,12876,Scaleway SAS,FR,France
+195.200.28.173,216071,SERVERS TECH FZCO,NL,The Netherlands
+196.242.141.22,48950,Global Custom Data Limited,DE,Germany
+198.23.209.196,36352,HostPapa,US,United States
+199.188.100.215,36352,HostPapa,US,United States
+199.217.98.55,399629,BL Networks,NL,The Netherlands
+202.61.137.217,152194,CTG Server Limited,JP,Japan
+202.155.157.107,138115,PT Deneva,ID,Indonesia
+202.160.76.235,148996,GLOBAL COMMUNICATION NETWORK LIMITED,TW,Taiwan
+202.181.177.148,210083,Privex Inc.,SE,Sweden
+203.23.179.204,137409,GSL Networks Pty LTD,DE,Germany
+203.88.125.186,35916,MULTACOM CORPORATION,US,United States
+204.152.220.114,36352,HostPapa,US,United States
+204.194.54.61,140869,Turing Group Limited,US,United States
+206.189.21.72,14061,"DigitalOcean, LLC",GB,United Kingdom
+207.57.135.209,139659,LUCIDACLOUD LIMITED,CN,China
+207.180.205.54,51167,Contabo GmbH,FR,France
+207.180.234.231,51167,Contabo GmbH,FR,France
+208.123.119.210,395092,Shock Hosting LLC,US,United States
+209.99.186.221,402253,SKN Subnet & Telecom Ltd,CH,Switzerland
+211.154.20.87,146817,"Hubei Feixun Network Co., Ltd",CN,China
+212.60.151.85,203090,BITSFLOWCLOUD LTD,DE,Germany
+212.192.13.74,26383,Baxet Group Inc.,HK,Hong Kong
+213.145.86.232,396356,Latitude.sh,US,United States
+213.165.56.23,213887,WAIcore Ltd,DE,Germany
+213.165.60.71,207713,GLOBAL INTERNET SOLUTIONS LLC,RU,Russia
+213.183.56.126,57169,EDIS GmbH,RU,Russia
+213.209.159.254,208137,Feo Prest SRL,DE,Germany
+213.255.246.182,62240,Clouvider,GB,United Kingdom
+216.74.123.163,396356,Latitude.sh,US,United States
+216.126.227.44,14956,RouterHosting LLC,US,United States
+216.126.227.154,14956,RouterHosting LLC,US,United States
+216.128.176.246,20473,"The Constant Company, LLC",CA,Canada
+216.146.26.48,53724,EXTRAVM LLC,SG,Singapore
+217.156.65.70,200019,ALEXHOST SRL,MD,Moldova
+217.182.129.250,16276,OVH SAS,FR,France
